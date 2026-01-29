@@ -1,0 +1,10 @@
+body{
+    text-align: center;
+    margin:0;
+    background : darkgray;
+    overflow: hidden   ; 
+}
+
+#simulator{
+    background: lightgray;
+}
